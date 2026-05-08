@@ -1,0 +1,147 @@
+[
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_001.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_002.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_003.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_004.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_005.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_006.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_007.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_008.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_009.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_010.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_011.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_012.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_013.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_014.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_015.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_016.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_017.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_018.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_019.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_020.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_021.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_022.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_023.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_024.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\real\\real_025.jpg",
+    "expected_label": "Real",
+    "generator": "Camera"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_01.jpg",
+    "expected_label": "AI",
+    "generator": "RealAI"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_02.jpg",
+    "expected_label": "AI",
+    "generator": "RealAI"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_03.png",
+    "expected_label": "AI",
+    "generator": "RealAI"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_04.png",
+    "expected_label": "AI",
+    "generator": "RealAI"
+  }
+]

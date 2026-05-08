@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Data files
+*.csv
+*.xlsx
+*.json
+!test_manifest*.json
+
+# Images (too large for repo)
+# images/
+
+# Logs
+*.txt
+
+# OS
+.DS_Store
+Thumbs.db

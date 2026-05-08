@@ -1,0 +1,22 @@
+[
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_01.jpg",
+    "expected_label": "AI",
+    "generator": "RealAI_01"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_02.jpg",
+    "expected_label": "AI",
+    "generator": "RealAI_02"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_03.png",
+    "expected_label": "AI",
+    "generator": "RealAI_03"
+  },
+  {
+    "image_path": "C:\\Users\\Lenovo\\WorkBuddy\\20260507132830\\ai-image-test\\images\\ai\\manual\\ai_04.png",
+    "expected_label": "AI",
+    "generator": "RealAI_04"
+  }
+]
